@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rapport MSP Maroeuil 2026</title>
+<meta name="description" content="Préparation du rapport d'activité 2026 de la Maison de Santé Pluriprofessionnelle de Maroeuil.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=IBM+Plex+Mono:wght@500&family=Literata:opsz,wght@7..72,650&display=swap">
+<style>
+/* ============================================================
+   POUR METTRE À JOUR : modifier les blocs MISSIONS / PROTOCOLES
+   plus bas, ou coller le lien Jotform dans JOTFORM_URL (script).
+   ============================================================ */
+:root{
+  --bg:#f4f6f5; --surface:#fff; --ink:#1c2829; --muted:#5a6a6a; --line:#d8e0dd;
+  --accent:#1d5c68; --accent-soft:#e2eef0; --flag:#9a5b0c; --flag-soft:#fbf1e0;
+  --ok:#2c7a4b; --ok-soft:#e3f2e8; --bad:#a63d33;
+  --f-display:"Literata",Georgia,serif; --f-body:"Atkinson Hyperlegible",system-ui,sans-serif; --f-mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#121a1b; --surface:#1a2425; --ink:#e3ebea; --muted:#9aaaa9; --line:#2d3b3c;
+  --accent:#7cc2cf; --accent-soft:#1c3539; --flag:#e6b25c; --flag-soft:#3a2d17;
+  --ok:#7fcf9c; --ok-soft:#183324; --bad:#ef8f84; color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.55}
+.wrap{max-width:1100px;margin:0 auto;padding:28px 20px 60px}
+header{display:grid;gap:10px;padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:26px}
+.eyebrow{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1,h2,h3{font-family:var(--f-display);font-weight:650;margin:0;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(1.7rem,3.6vw,2.4rem)} h2{font-size:1.4rem} h3{font-size:1.08rem}
+.lead{max-width:70ch;color:var(--muted);margin:0}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+nav a{color:var(--accent);background:var(--accent-soft);text-decoration:none;padding:6px 12px;border-radius:999px;font-size:.92rem}
+main{display:grid;gap:28px}
+section{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px;display:grid;gap:18px;min-width:0;scroll-margin-top:12px}
+.note{font-size:.9rem;color:var(--muted);margin:0}
+.mission{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:20px;border-top:1px solid var(--line);padding-top:18px}
+.mission img{width:100%;height:auto;border-radius:6px;border:1px solid var(--line);display:block}
+.mission .body{display:grid;gap:8px;align-content:start;min-width:0}
+dl{display:grid;grid-template-columns:minmax(110px,150px) minmax(0,1fr);gap:4px 14px;margin:0;font-size:.95rem}
+dt{color:var(--muted)} dd{margin:0}
+.pill{display:inline-block;font-size:.76rem;padding:2px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);white-space:nowrap;vertical-align:middle}
+.pill.ok{background:var(--ok-soft);color:var(--ok)} .pill.warn{background:var(--flag-soft);color:var(--flag)}
+.todo{background:var(--flag-soft);border-radius:8px;padding:8px 12px;font-size:.9rem}
+.proto{border-top:1px solid var(--line);padding-top:18px;display:grid;gap:10px}
+.proto-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--line)}
+th{font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td.n,th.n{text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+td.q{color:var(--flag);font-family:var(--f-body)}
+ol{margin:0;padding-left:1.2em;font-size:.94rem}
+.form-box{border:1px dashed var(--line);border-radius:8px;padding:18px;color:var(--muted)}
+iframe.jot{width:100%;min-height:1100px;border:0;border-radius:8px;background:var(--surface)}
+a{color:var(--accent)}
+footer{margin-top:30px;font-size:.85rem;color:var(--muted)}
+@media (max-width:640px){.mission{grid-template-columns:minmax(0,1fr)}.mission img{max-width:260px}dl{grid-template-columns:minmax(0,1fr)}dd{margin-bottom:6px}}
+/* Couleurs par bloc */
+.blk-miss{--c:#b45f06;--cs:#fff1dc}
+.blk-proto{--c:#17736c;--cs:#dff3ef}
+.blk-stage{--c:#6b4bb8;--cs:#eee8fb}
+.blk-form{--c:#2b5aa6;--cs:#e4edfb}
+@media (prefers-color-scheme:dark){.blk-miss{--c:#f2b45e;--cs:#3b2a14}.blk-proto{--c:#6fd1c6;--cs:#173733}.blk-stage{--c:#b9a3f2;--cs:#2b2342}.blk-form{--c:#8fb3f0;--cs:#1b2a44}}
+section.blk{border-top:6px solid var(--c);background:linear-gradient(180deg,var(--cs) 0,var(--surface) 140px)}
+section.blk>h2{color:var(--c)}
+section.blk .proto-head h3,section.blk .mission h3{color:var(--c)}
+nav a.blk-miss,nav a.blk-proto,nav a.blk-stage,nav a.blk-form{background:var(--cs);color:var(--c);border:1px solid var(--c)}
+.blk-stage .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:0;padding:0;list-style:none;counter-reset:s}
+.blk-stage .steps li{background:var(--cs);border-radius:8px;padding:10px 12px;font-size:.92rem;counter-increment:s}
+.blk-stage .steps li::before{content:counter(s);display:inline-block;width:22px;height:22px;border-radius:50%;background:var(--c);color:var(--surface);text-align:center;font-weight:700;font-size:.8rem;line-height:22px;margin-right:8px}
+</style>
+<body>
+<div class="wrap">
+<header>
+  <div class="eyebrow">Maison de Santé Pluriprofessionnelle de Maroeuil</div>
+  <h1>Préparation du rapport d'activité 2026</h1>
+  <p class="lead">Cette page rassemble les actions de santé publique menées en 2026 et l'état des protocoles, avec les résultats 2025 pour comparaison. Chaque professionnel peut compléter ce qui le concerne grâce aux formulaires en bas de page. La participation est facultative, mais chaque précision enrichit le rapport.</p>
+  <nav><a class="blk-miss" href="#missions">Missions de santé publique</a><a class="blk-proto" href="#protocoles">Protocoles pluriprofessionnels</a><a class="blk-stage" href="#stages">Stages</a><a class="blk-form" href="#completer">Compléter</a></nav>
+</header>
+
+<main>
+<section id="missions" class="blk blk-miss">
+  <h2>Missions de santé publique 2026</h2>
+  <p class="note">La coordination dispose déjà des affiches et des informations générales. Pour chaque action, merci d'ajouter vos précisions : fréquentation, déroulé, retours des participants, orientations, points à améliorer.</p>
+
+  <article class="mission">
+    <a href="affiches/journee-rein-23-mars-2026.jpg" target="_blank" rel="noopener"><img src="affiches/journee-rein-23-mars-2026.jpg" alt="Affiche de la Journée mondiale du rein du 23 mars 2026" loading="lazy"></a>
+    <div class="body">
+      <h3>Journée mondiale du rein : dépistage gratuit de la maladie rénale <span class="pill ok">Réalisée</span></h3>
+      <dl><dt>Date</dt><dd>Lundi 23 mars 2026 · MSP de Maroeuil, sans rendez-vous</dd><dt>Format</dt><dd>Dépistage gratuit en deux étapes : kit de test et orientation à la Pharmacie Ternaux, puis test par bandelette urinaire et mesure de la tension par l'équipe médicale de la MSP</dd><dt>Public visé</dt><dd>Personnes à risque : diabétiques, hypertendus, maladies cardio-vasculaires, surpoids, antécédents familiaux</dd><dt>Partenaire</dt><dd>Pharmacie Ternaux</dd><dt>Lien</dt><dd>Protocole maladie rénale chronique</dd></dl>
+      <p class="note"><a href="affiches/journee-rein-23-mars-2026-verso.jpg" target="_blank" rel="noopener">Voir le verso du flyer</a></p>
+      <div class="todo">À préciser : professionnels présents, nombre de personnes dépistées, nombre de résultats anormaux et d'orientations vers le médecin traitant, patients inclus ensuite dans le protocole MRC, retours, points à améliorer.</div>
+    </div>
+  </article>
+
+  <article class="mission">
+    <a href="affiches/atelier-diabete-13-juin-2026.jpg" target="_blank" rel="noopener"><img src="affiches/atelier-diabete-13-juin-2026.jpg" alt="Affiche de l'atelier nutrition santé pour les patients diabétiques du 13 juin 2026" loading="lazy"></a>
+    <div class="body">
+      <h3>Atelier nutrition santé : patients diabétiques <span class="pill ok">Réalisée</span></h3>
+      <dl><dt>Date</dt><dd>Samedi 13 juin 2026, 10h–12h · MSP de Maroeuil</dd><dt>Format</dt><dd>Atelier collectif pour apprendre à composer des menus sains et réviser ses connaissances sur l'alimentation équilibrée · 5 € · 8 personnes maximum, sur réservation</dd><dt>Animation</dt><dd>Mme Clara Masclef, diététicienne nutritionniste</dd><dt>Lien</dt><dd>Protocole diabète</dd></dl>
+      <div class="todo">À préciser : nombre de participants, patients orientés par un médecin ou une infirmière de la MSP, contenu et outils utilisés, satisfaction, suites (suivi individuel, nouvel atelier).</div>
+    </div>
+  </article>
+
+  <article class="mission">
+    <a href="affiches/marche-sante-3-septembre-2026.jpg" target="_blank" rel="noopener"><img src="affiches/marche-sante-3-septembre-2026.jpg" alt="Affiche de la marche santé du 3 septembre 2026" loading="lazy"></a>
+    <div class="body">
+      <h3>Marches santé (3 séances) <span class="pill ok">Réalisée</span></h3>
+      <dl><dt>Dates</dt><dd>Jeudi 3 septembre, jeudi 29 octobre et jeudi 26 novembre 2026 · départ à 13h30 devant la maison de santé</dd><dt>Format</dt><dd>Marche encadrée, gratuite sur inscription, ouverte à tous les patients quelle que soit leur condition physique · 2 groupes de 5 participants (10 places)</dd><dt>Encadrement</dt><dd>Dr Julie Fatous, médecin généraliste ; Mme Célia Boughriet, infirmière</dd></dl>
+      <p class="note"><a href="affiches/marche-sante-26-novembre-2026.jpg" target="_blank" rel="noopener">Voir l'affiche du 26 novembre</a></p>
+      <div class="todo">À préciser : nombre de participants à chaque séance, participants fidèles d'une séance à l'autre, profil des participants (âge, pathologies suivies, patients orientés par un professionnel), parcours et durée, retours, envie d'en faire un rendez-vous régulier en 2027.</div>
+    </div>
+  </article>
+
+  <article class="mission">
+    <a href="affiches/atelier-menopause-19-septembre-2026.jpg" target="_blank" rel="noopener"><img src="affiches/atelier-menopause-19-septembre-2026.jpg" alt="Affiche de l'atelier nutrition santé ménopause du 19 septembre 2026" loading="lazy"></a>
+    <div class="body">
+      <h3>Atelier nutrition santé : ménopause <span class="pill ok">Réalisée</span></h3>
+      <dl><dt>Date</dt><dd>Samedi 19 septembre 2026, 10h–12h · MSP de Maroeuil</dd><dt>Format</dt><dd>Atelier collectif : prise de poids, ballonnements, bouffées de chaleur, aliments à favoriser · 5 € · 8 personnes maximum, sur réservation</dd><dt>Animation</dt><dd>Mme Clara Masclef, diététicienne nutritionniste</dd></dl>
+      <div class="todo">À préciser : nombre de participantes, mode d'orientation (médecin, sage-femme, affiche…), contenu et outils utilisés, satisfaction, suites prévues.</div>
+    </div>
+  </article>
+
+  <article class="mission">
+    <a href="affiches/octobre-rose-14-octobre-2026.jpg" target="_blank" rel="noopener"><img src="affiches/octobre-rose-14-octobre-2026.jpg" alt="Affiche Octobre Rose du 14 octobre 2026" loading="lazy"></a>
+    <div class="body">
+      <h3>Octobre Rose : mieux se connaître pour mieux se protéger <span class="pill ok">Réalisée</span></h3>
+      <dl><dt>Date</dt><dd>Mercredi 14 octobre 2026, 14h–16h · MSP de Maroeuil</dd><dt>Format</dt><dd>Dépistage, informations, ateliers pratiques et échanges avec des professionnels · atelier d'autopalpation sur buste 3D avec anomalie</dd><dt>Intervenante</dt><dd>Mme Emilie Leroux, sage-femme</dd><dt>Partenaire</dt><dd>Pharmacie Ternaux</dd></dl>
+      <div class="todo">À préciser : nombre de personnes reçues, nombre de participantes à l'atelier d'autopalpation, orientations vers un dépistage (mammographie) ou une consultation, autres professionnels présents, retours, points à améliorer.</div>
+    </div>
+  </article>
+
+  <article class="mission">
+    <a href="affiches/atelier-colopathie-31-octobre-2026.jpg" target="_blank" rel="noopener"><img src="affiches/atelier-colopathie-31-octobre-2026.jpg" alt="Affiche de l'atelier colopathie fonctionnelle du 31 octobre 2026" loading="lazy"></a>
+    <div class="body">
+      <h3>Atelier « Colopathie fonctionnelle : mieux comprendre pour mieux vivre au quotidien » <span class="pill ok">Réalisée</span></h3>
+      <dl><dt>Date</dt><dd>Samedi 31 octobre 2026, 10h–12h · MSP de Maroeuil</dd><dt>Format</dt><dd>Atelier collectif : échanger sur ses symptômes, adapter son alimentation, découvrir des conseils pratiques · 5 € · 8 personnes maximum, sur réservation</dd><dt>Animation</dt><dd>Une diététicienne nutritionniste et un professionnel de santé</dd></dl>
+      <div class="todo">À préciser : noms des animateurs, nombre de participants, mode d'orientation des participants, contenu et outils utilisés, satisfaction, suites prévues.</div>
+    </div>
+  </article>
+  <p class="note">Une autre action a eu lieu en 2026 et n'apparaît pas ici ? Signalez-la dans le formulaire en choisissant « Autre action 2026 ».</p>
+</section>
+
+<section id="protocoles" class="blk blk-proto">
+  <h2>Protocoles pluriprofessionnels</h2>
+  <p class="note">Trois protocoles sont suivis en 2026. Les cases « ? » sont à renseigner pour 2026. Quand un indicateur n'a pas été mesuré en 2025, il est noté « non mesuré » : ce serait l'occasion de le relever cette année.</p>
+
+  <div class="proto">
+    <div class="proto-head"><h3>Prise en charge coordonnée autour du diabète</h3><span class="pill warn">Évaluation 2026 à faire</span></div>
+    <p class="note">Référent : Dr Pascal Leroy · Outil : grille de suivi dans WEDA · Dernière mise à jour : septembre 2025</p>
+    <div class="tbl"><table><thead><tr><th>Indicateur</th><th class="n">2024</th><th class="n">2025</th><th class="n">2026</th></tr></thead><tbody>
+      <tr><td>Patients inclus (suivis avec la grille WEDA)</td><td class="n">—</td><td class="n">186</td><td class="n q">?</td></tr>
+      <tr><td>Patients orientés vers la diététicienne</td><td class="n">34 %</td><td class="n">78 (42 %)</td><td class="n q">?</td></tr>
+      <tr><td>Prescription du dépistage rénal annuel</td><td class="n">83 %</td><td class="n">169 (91 %)</td><td class="n q">?</td></tr>
+      <tr><td>Prescription de soins de pédicurie après gradation</td><td class="n">87 %</td><td class="n">175 (94 %)</td><td class="n q">?</td></tr>
+      <tr><td>Patients à jour de leurs examens de dépistage</td><td class="n">—</td><td class="n">93 %</td><td class="n q">?</td></tr>
+      <tr><td>Patients satisfaits de la coordination</td><td class="n">—</td><td class="n">96 %</td><td class="n q">?</td></tr>
+    </tbody></table></div>
+    <p class="note">Pistes retenues en 2025, où en est-on ?</p>
+    <ol><li>Maintenir assez de créneaux chez la diététicienne pour l'éducation thérapeutique</li><li>Poursuivre la traçabilité des vaccinations (Prevenar 13, Pneumovax) dans la grille WEDA</li></ol>
+  </div>
+
+  <div class="proto">
+    <div class="proto-head"><h3>Dépistage et prise en charge de la maladie rénale chronique</h3><span class="pill warn">Évaluation 2026 à faire</span></div>
+    <p class="note">Référente : Dr Julie Fatous · Partenaire : Pharmacie Ternaux · Dernière mise à jour : octobre 2025</p>
+    <div class="tbl"><table><thead><tr><th>Indicateur</th><th class="n">2025</th><th class="n">2026</th></tr></thead><tbody>
+      <tr><td>Patients inclus dans le protocole</td><td class="n">79</td><td class="n q">?</td></tr>
+      <tr><td>Patients diagnostiqués insuffisants rénaux</td><td class="n">non mesuré</td><td class="n q">?</td></tr>
+      <tr><td>RCP ayant traité le sujet</td><td class="n">26</td><td class="n q">?</td></tr>
+      <tr><td>Hospitalisations pour complication liée à la MRC</td><td class="n">14</td><td class="n q">?</td></tr>
+      <tr><td>Patients à risque ayant eu un dosage RAC dans l'année</td><td class="n">non mesuré</td><td class="n q">?</td></tr>
+      <tr><td>Satisfaction des patients inclus</td><td class="n">non mesurée</td><td class="n q">?</td></tr>
+    </tbody></table></div>
+    <p class="note">Pistes retenues en 2025, où en est-on ?</p>
+    <ol><li>Objectif 2026 : dépistage annuel du RAC pour 100 % des patients à risque</li><li>Renforcer l'éducation aux signes d'alerte (œdèmes, variations de tension) par les IDE</li></ol>
+  </div>
+
+  <div class="proto">
+    <div class="proto-head"><h3>Prise en charge de l'insuffisance cardiaque</h3><span class="pill warn">Évaluation 2026 à faire</span></div>
+    <p class="note">Référente : Dr Julie Fatous · Dernière mise à jour : octobre 2025</p>
+    <div class="tbl"><table><thead><tr><th>Indicateur</th><th class="n">2025</th><th class="n">2026</th></tr></thead><tbody>
+      <tr><td>Patients inclus dans le protocole</td><td class="n">48</td><td class="n q">?</td></tr>
+      <tr><td>Hospitalisations pour décompensation</td><td class="n">6</td><td class="n q">?</td></tr>
+      <tr><td>Décès dans la cohorte suivie</td><td class="n">6</td><td class="n q">?</td></tr>
+      <tr><td>Patients avec dosage BNP / NT-proBNP et fonction rénale</td><td class="n">non mesuré</td><td class="n q">?</td></tr>
+      <tr><td>Patients avec consultation cardiologique ou échographie dans l'année</td><td class="n">non mesuré</td><td class="n q">?</td></tr>
+      <tr><td>Dysfonctionnements signalés</td><td class="n">non mesuré</td><td class="n q">?</td></tr>
+    </tbody></table></div>
+    <p class="note">Pistes retenues en 2025, où en est-on ?</p>
+    <ol><li>Revue de morbi-mortalité sur les décès et hospitalisations de 2025</li><li>Fiches pratiques patients sur l'insuffisance cardiaque</li><li>Alerte visuelle dans WEDA en cas de prise de poids rapide</li></ol>
+  </div>
+
+  <p class="note">Le protocole de prise en charge des patients sous AVK a été arrêté fin 2025 : ces patients sont désormais suivis hors protocole. Rien à renseigner pour 2026.</p>
+</section>
+
+<section id="stages" class="blk blk-stage">
+  <h2>Accueil de stagiaires 2026</h2>
+  <p class="note">Vous avez accueilli un stagiaire, un étudiant ou un interne à la MSP en 2026 ? Déclarez-le ici, un formulaire par stage, et joignez l'attestation de stage. Ces éléments alimentent la partie « accueil de stagiaires » du rapport.</p>
+  <ol class="steps"><li>Renseignez le maître de stage et le stagiaire</li><li>Indiquez le type de stage, l'école ou la faculté et les dates</li><li>Joignez l'attestation de stage (PDF ou photo)</li></ol>
+  <div id="jot-stages"><div class="form-box">Chargement du formulaire stages…</div></div>
+</section>
+
+<section id="completer" class="blk blk-form">
+  <h2>Compléter une action ou un protocole</h2>
+  <p class="note">Indiquez votre nom, l'action ou le protocole concerné et vos informations. Vous pouvez joindre un document (bilan, photos, liste de présence, extraction WEDA). Les réponses sont centralisées par la coordination puis reportées dans le rapport.</p>
+  <div id="jot-zone"><div class="form-box">Chargement du formulaire…</div></div>
+</section>
+</main>
+
+<footer>MSP de Maroeuil · 133 rue Jean Jaurès, 62161 Maroeuil · 03 21 24 36 66 · Coordination : Coorsanté · Dernière mise à jour : décembre 2026</footer>
+</div>
+<script>
+// Coller ici les liens des formulaires Jotform, ex. "https://form.jotform.com/123456789012345"
+var JOTFORM_URL = "https://form.jotform.com/263495501436055";
+var JOTFORM_STAGES_URL = "https://form.jotform.com/263494942730060";
+function poserFormulaire(url, zoneId, titre, hauteur) {
+  if (!/^https:\/\/([a-z0-9-]+\.)*jotform\.(com|eu|me)\//i.test(url)) return;
+  var z = document.getElementById(zoneId); if (!z) return;
+  var f = document.createElement("iframe");
+  f.className = "jot"; f.src = url; f.title = titre; f.loading = "lazy"; f.style.minHeight = hauteur;
+  z.innerHTML = ""; z.appendChild(f);
+  var p = document.createElement("p"); p.className = "note";
+  var a = document.createElement("a"); a.href = url; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Ouvrir le formulaire dans un nouvel onglet";
+  p.appendChild(a); z.appendChild(p);
+}
+poserFormulaire(JOTFORM_URL, "jot-zone", "Formulaire de saisie", "1100px");
+poserFormulaire(JOTFORM_STAGES_URL, "jot-stages", "Formulaire stages", "1300px");
+</script>
+</body>
+</html>
